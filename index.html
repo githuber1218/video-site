@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>视频播放</title>
+  <style>
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto; background:#111; color:#eee; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 16px; }
+    video { width: 100%; height: auto; background:#000; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>视频播放</h1>
+    <video controls preload="metadata">
+      <source src="output.mp4" type="video/mp4" />
+      您的浏览器不支持 HTML5 video。
+    </video>
+    <p>若无法播放，请尝试更换浏览器或下载：<a href="output.mp4" download>下载视频</a></p>
+  </div>
+</body>
+</html>
